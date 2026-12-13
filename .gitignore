@@ -1,0 +1,27 @@
+# Configuración local y secretos
+.env
+.environments/
+
+# Entornos y archivos generados por Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Datos de ejecución y bases locales
+instance/*
+!instance/.gitignore
+*.sqlite
+*.sqlite3
+*.db
+
+# Herramientas, cachés y reportes
+.vs/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/

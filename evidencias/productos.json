@@ -1,0 +1,16 @@
+[
+  {
+    "id": 2,
+    "nombre": "Teclado",
+    "precio": 49.99,
+    "imagen_url": null,
+    "categoria_id": 2
+  },
+  {
+    "id": 3,
+    "nombre": "Mouse inalámbrico",
+    "precio": 25.99,
+    "imagen_url": "https://res.cloudinary.com/x3znswqv/image/upload/v1797202638/catalogo-flask/mouse-wireless-product-3.svg",
+    "categoria_id": 2
+  }
+]

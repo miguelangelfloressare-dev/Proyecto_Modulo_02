@@ -1,0 +1,3 @@
+from .productoResource import ProductoResource, ProductoDetailResource
+from .categoriaResource import CategoriaResource, CategoriaDetailResource
+from .usuarioResource import UsuarioResource, UsuarioDetailResource

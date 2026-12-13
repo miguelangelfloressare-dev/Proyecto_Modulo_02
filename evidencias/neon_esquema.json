@@ -1,0 +1,98 @@
+{
+  "dialecto": "postgresql",
+  "migracion_aplicada": "0b059294d1e8",
+  "tablas": [
+    {
+      "tabla": "usuarios",
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "INTEGER",
+          "nullable": false,
+          "primary_key": true
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "VARCHAR(100)",
+          "nullable": false,
+          "primary_key": false
+        },
+        {
+          "nombre": "email",
+          "tipo": "VARCHAR(100)",
+          "nullable": false,
+          "primary_key": false
+        }
+      ],
+      "claves_foraneas": []
+    },
+    {
+      "tabla": "categorias",
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "INTEGER",
+          "nullable": false,
+          "primary_key": true
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "VARCHAR(100)",
+          "nullable": false,
+          "primary_key": false
+        }
+      ],
+      "claves_foraneas": []
+    },
+    {
+      "tabla": "productos",
+      "columnas": [
+        {
+          "nombre": "id",
+          "tipo": "INTEGER",
+          "nullable": false,
+          "primary_key": true
+        },
+        {
+          "nombre": "nombre",
+          "tipo": "VARCHAR(100)",
+          "nullable": false,
+          "primary_key": false
+        },
+        {
+          "nombre": "precio",
+          "tipo": "DOUBLE PRECISION",
+          "nullable": false,
+          "primary_key": false
+        },
+        {
+          "nombre": "imagen_url",
+          "tipo": "VARCHAR(255)",
+          "nullable": true,
+          "primary_key": false
+        },
+        {
+          "nombre": "categoria_id",
+          "tipo": "INTEGER",
+          "nullable": false,
+          "primary_key": false
+        }
+      ],
+      "claves_foraneas": [
+        {
+          "name": "productos_categoria_id_fkey",
+          "constrained_columns": [
+            "categoria_id"
+          ],
+          "referred_schema": null,
+          "referred_table": "categorias",
+          "referred_columns": [
+            "id"
+          ],
+          "options": {},
+          "comment": null
+        }
+      ]
+    }
+  ]
+}
